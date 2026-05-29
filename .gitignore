@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Benchmark exports (keep folder via .gitkeep)
+results/*.csv
+results/*.json
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
